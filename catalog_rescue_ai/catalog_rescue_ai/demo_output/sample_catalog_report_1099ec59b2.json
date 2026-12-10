@@ -1,0 +1,31 @@
+{
+  "job_id": "1099ec59b2",
+  "source": "sample_catalog.xlsx",
+  "output": "sample_catalog_cleaned_1099ec59b2.xlsx",
+  "rows_checked": 3,
+  "issues_count": 4,
+  "issues": [
+    {
+      "row": 3,
+      "type": "missing_name",
+      "detail": "اسم المنتج فارغ"
+    },
+    {
+      "row": 3,
+      "type": "invalid_price",
+      "detail": "السعر غير رقمي: غير محدد"
+    },
+    {
+      "row": 3,
+      "type": "duplicate_sku",
+      "detail": "كود مكرر: p-001"
+    },
+    {
+      "row": 4,
+      "type": "negative_price",
+      "detail": "السعر سالب"
+    }
+  ],
+  "created_at": "2026-11-26T07:20:09",
+  "note": "لم يتم تغيير الأسعار أو أكواد المنتجات؛ التنظيف شكلي والتقرير يحتاج مراجعة بشرية."
+}

@@ -1,0 +1,14 @@
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+*.pyc
+backups/
+backup/
+.venv/
+venv/
+node_modules/
+logs/
+tayr_ledger.json

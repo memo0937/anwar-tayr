@@ -1,0 +1,21 @@
+Catalog Rescue AI — تقرير تحقق 0.2.0
+التاريخ: 2026-11-26
+
+النتيجة:
+- compileall: PASS
+- unittest: 2 tests PASS
+- FastAPI GET /health: HTTP 200
+- FastAPI GET /: HTTP 200
+- Excel upload sample_catalog.xlsx: HTTP 200، ورابط التنزيل ظهر في الاستجابة
+- Image upload PNG: HTTP 200، OCR used=true، تنزيل النص HTTP 200
+- Scanned PDF upload: HTTP 200، OCR used=true لصفحة واحدة، تنزيل النص HTTP 200
+
+ملاحظة جودة OCR:
+في صورة الاختبار قرأ Tesseract بعض الرموز/الأرقام بشكل غير صحيح (مثلاً A قد تُقرأ 0 أو 8). لذلك لا يعتمد على OCR في الأسعار أو SKU أو EAN قبل مراجعة إنسانية.
+
+بيئة الاختبار:
+بيئة Linux للاختبار تحتوي Python 3.13 وTesseract 5.5 وPoppler وبيانات ara/eng.
+لم يتم تشغيل النسخة على هاتف المستخدم أو Termux الخاص به؛ تثبيت Termux الفعلي لم يُتحقق منه بعد.
+
+الأمان:
+الخادم يبقى على 127.0.0.1 فقط. لا توجد مصادقة مستخدمين ولا تشفير للملفات المحلية. لا تستخدمه على شبكة عامة ولا ترفع ملفات تجارية سرية دون موافقة صاحبها.
