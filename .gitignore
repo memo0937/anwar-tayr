@@ -3,12 +3,14 @@
 *.sqlite
 *.sqlite3
 *.db
+*.pem
+*.key
 __pycache__/
 *.pyc
-backups/
-backup/
 .venv/
 venv/
 node_modules/
 logs/
+backup/
+backups/
 tayr_ledger.json
